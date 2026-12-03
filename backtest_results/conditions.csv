@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-02 05:00:00,60400.3,0,False,False,False,False,False,False,60400.3,True
-2026-12-02 06:00:00,59864.6,-1,False,False,False,True,False,True,60163.922999999995,True
-2026-12-02 07:00:00,59690.4,0,False,False,False,False,False,True,59690.4,True
-2026-12-02 08:00:00,59858.3,0,False,False,False,False,False,True,59858.3,True
-2026-12-02 09:00:00,59709.5,0,False,False,False,False,False,True,59709.5,True
-2026-12-02 10:00:00,59794.9,0,False,False,False,False,False,True,59794.9,True
-2026-12-02 11:00:00,59864.2,0,False,False,False,False,False,True,59864.2,True
-2026-12-02 12:00:00,60155.2,0,False,False,True,False,False,True,60155.2,True
-2026-12-02 13:00:00,59922.0,0,False,False,False,False,False,True,59922.0,True
-2026-12-02 14:00:00,59888.3,0,False,False,False,False,False,True,59888.3,True
-2026-12-02 15:00:00,60189.7,0,False,False,False,False,False,False,60189.7,True
-2026-12-02 16:00:00,60222.5,0,False,False,False,False,False,True,60222.5,True
+2026-12-03 08:00:00,59265.2,0,False,False,False,False,False,False,59265.2,True
+2026-12-03 09:00:00,59530.5,0,False,False,True,False,False,False,59530.5,True
+2026-12-03 10:00:00,59316.7,0,False,False,False,False,False,True,59316.7,True
+2026-12-03 11:00:00,59382.3,0,False,False,False,False,False,False,59382.3,True
+2026-12-03 12:00:00,58697.7,-1,False,False,False,True,False,True,58991.18849999999,True
+2026-12-03 13:00:00,56832.6,-1,True,False,False,True,False,True,57116.76299999999,True
+2026-12-03 14:00:00,56992.4,1,True,False,False,False,False,True,56707.438,True
+2026-12-03 15:00:00,56171.9,1,True,False,False,False,False,True,55891.0405,True
+2026-12-03 16:00:00,55902.1,1,True,False,False,False,False,True,55622.5895,True
+2026-12-03 17:00:00,53030.4,-1,True,False,False,True,False,True,53295.551999999996,True
+2026-12-03 18:00:00,52925.3,1,True,False,False,False,False,True,52660.673500000004,True
+2026-12-03 19:00:00,53170.2,0,False,False,False,False,False,True,53170.2,True
