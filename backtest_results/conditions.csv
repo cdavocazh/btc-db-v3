@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-05 04:00:00,48790.0,0,False,False,False,False,False,True,48790.0,True
-2026-12-05 05:00:00,48073.7,0,False,False,False,False,False,True,48073.7,True
-2026-12-05 06:00:00,46015.9,-1,True,False,False,True,False,True,46245.979499999994,True
-2026-12-05 07:00:00,45492.2,1,True,False,False,False,False,True,45264.738999999994,True
-2026-12-05 08:00:00,43999.7,1,True,False,False,False,False,True,43779.701499999996,True
-2026-12-05 09:00:00,43387.5,1,True,False,False,False,False,True,43170.5625,True
-2026-12-05 10:00:00,44022.3,0,False,False,False,False,False,True,44022.3,True
-2026-12-05 11:00:00,44130.6,0,False,False,False,False,False,True,44130.6,True
-2026-12-05 12:00:00,44566.3,0,False,False,False,False,False,True,44566.3,True
-2026-12-05 13:00:00,44310.8,0,False,False,False,False,False,True,44310.8,True
 2026-12-05 14:00:00,44965.4,0,False,False,False,False,False,True,44965.4,True
-2026-12-05 15:00:00,45069.6,0,False,False,False,False,False,True,45069.6,True
+2026-12-05 15:00:00,44849.3,0,False,False,False,False,False,True,44849.3,True
+2026-12-05 16:00:00,45195.3,0,False,False,False,False,False,True,45195.3,True
+2026-12-05 17:00:00,44351.7,0,False,False,False,False,False,True,44351.7,True
+2026-12-05 18:00:00,44120.9,-1,False,False,False,True,False,True,44341.504499999995,True
+2026-12-05 19:00:00,43469.2,0,False,False,False,False,False,True,43469.2,True
+2026-12-05 20:00:00,41325.6,-1,False,False,False,True,False,True,41532.227999999996,True
+2026-12-05 21:00:00,42261.5,0,False,False,False,False,False,True,42261.5,True
+2026-12-05 22:00:00,42948.4,0,False,False,False,False,False,False,42948.4,True
+2026-12-05 23:00:00,42268.3,0,False,False,False,False,False,False,42268.3,True
+2026-12-06 00:00:00,43368.9,0,False,False,False,False,False,False,43368.9,True
+2026-12-06 01:00:00,43390.3,0,False,False,False,False,False,False,43390.3,True
