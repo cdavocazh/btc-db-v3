@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-07 04:00:00,46789.5,0,False,False,False,False,True,False,46789.5,True
-2026-12-07 05:00:00,46531.7,0,False,False,False,False,True,False,46531.7,True
-2026-12-07 06:00:00,45808.6,0,False,False,False,True,True,False,45808.6,True
-2026-12-07 07:00:00,46428.5,0,False,False,False,False,True,False,46428.5,True
-2026-12-07 08:00:00,46199.9,0,False,False,False,False,True,False,46199.9,True
-2026-12-07 09:00:00,46600.7,0,False,False,False,False,True,False,46600.7,True
-2026-12-07 10:00:00,47254.1,0,False,False,True,False,False,False,47254.1,True
-2026-12-07 11:00:00,47200.0,0,False,False,False,False,True,False,47200.0,True
-2026-12-07 12:00:00,47515.6,0,False,False,False,False,True,False,47515.6,True
-2026-12-07 13:00:00,47824.2,1,False,False,True,False,True,False,47585.079,True
-2026-12-07 14:00:00,48113.2,1,False,False,True,False,True,False,47872.634,True
-2026-12-07 15:00:00,47841.2,0,False,False,False,False,True,False,47841.2,True
+2026-12-07 18:00:00,47614.4,0,False,False,False,True,False,False,47614.4,True
+2026-12-07 19:00:00,47598.5,0,False,False,False,False,False,False,47598.5,True
+2026-12-07 20:00:00,46884.2,0,False,False,False,True,False,False,46884.2,True
+2026-12-07 21:00:00,46618.5,0,False,False,False,True,False,False,46618.5,True
+2026-12-07 22:00:00,46530.3,0,False,False,False,False,False,False,46530.3,True
+2026-12-07 23:00:00,47616.3,0,False,False,False,False,False,False,47616.3,True
+2026-12-08 00:00:00,47466.7,0,False,False,False,False,False,False,47466.7,True
+2026-12-08 01:00:00,47323.9,0,False,False,False,False,False,False,47323.9,True
+2026-12-08 02:00:00,47473.5,0,False,False,False,False,False,False,47473.5,True
+2026-12-08 03:00:00,47658.5,0,False,False,False,False,False,False,47658.5,True
+2026-12-08 04:00:00,47673.8,0,False,False,False,False,False,False,47673.8,True
+2026-12-08 05:00:00,47512.6,0,False,False,False,False,False,False,47512.6,True
