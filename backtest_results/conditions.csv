@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-08 04:00:00,47673.8,0,False,False,False,False,False,False,47673.8,True
-2026-12-08 05:00:00,47691.0,0,False,False,False,False,False,False,47691.0,True
-2026-12-08 06:00:00,47697.7,0,False,False,False,False,False,True,47697.7,True
-2026-12-08 07:00:00,47425.9,0,False,False,False,False,False,False,47425.9,True
-2026-12-08 08:00:00,46958.0,0,False,False,False,True,False,False,46958.0,True
-2026-12-08 09:00:00,46884.4,0,False,False,False,False,False,False,46884.4,True
-2026-12-08 10:00:00,46831.3,0,False,False,False,False,False,False,46831.3,True
-2026-12-08 11:00:00,47061.5,0,False,False,False,False,False,False,47061.5,True
-2026-12-08 12:00:00,47314.0,0,False,False,False,False,True,False,47314.0,True
-2026-12-08 13:00:00,47551.3,0,False,False,True,False,False,False,47551.3,True
-2026-12-08 14:00:00,47606.4,0,False,False,False,False,False,False,47606.4,True
-2026-12-08 15:00:00,47501.9,0,False,False,False,False,False,False,47501.9,True
+2026-12-08 17:00:00,47535.3,0,False,False,False,False,False,False,47535.3,True
+2026-12-08 18:00:00,47571.4,0,False,False,False,False,False,False,47571.4,True
+2026-12-08 19:00:00,47875.0,0,False,False,False,False,False,False,47875.0,True
+2026-12-08 20:00:00,47634.3,0,False,False,False,False,False,False,47634.3,True
+2026-12-08 21:00:00,47637.5,0,False,False,False,False,False,False,47637.5,True
+2026-12-08 22:00:00,46695.6,0,False,False,False,True,False,False,46695.6,True
+2026-12-08 23:00:00,46379.3,0,False,False,False,True,False,False,46379.3,True
+2026-12-09 00:00:00,46287.8,0,False,False,False,True,False,False,46287.8,True
+2026-12-09 01:00:00,46926.3,0,False,False,False,False,False,False,46926.3,True
+2026-12-09 02:00:00,47630.8,0,False,False,True,False,False,False,47630.8,True
+2026-12-09 03:00:00,47682.5,0,False,False,False,False,False,False,47682.5,True
+2026-12-09 04:00:00,47802.1,0,False,False,False,False,False,False,47802.1,True
