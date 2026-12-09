@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-09 02:00:00,47630.8,0,False,False,True,False,False,False,47630.8,True
-2026-12-09 03:00:00,47682.5,0,False,False,False,False,False,False,47682.5,True
-2026-12-09 04:00:00,47500.8,0,False,False,False,False,False,False,47500.8,True
-2026-12-09 05:00:00,47445.4,0,False,False,False,False,False,False,47445.4,True
-2026-12-09 06:00:00,47564.5,0,False,False,False,False,False,False,47564.5,True
-2026-12-09 07:00:00,47329.6,0,False,False,False,False,False,False,47329.6,True
-2026-12-09 08:00:00,47370.8,0,False,False,False,False,False,False,47370.8,True
-2026-12-09 09:00:00,47726.1,0,False,False,True,False,False,False,47726.1,True
-2026-12-09 10:00:00,47040.2,0,False,False,False,True,False,False,47040.2,True
-2026-12-09 11:00:00,47442.0,0,False,False,False,False,False,False,47442.0,True
-2026-12-09 12:00:00,47555.0,0,False,False,False,False,True,False,47555.0,True
-2026-12-09 13:00:00,47632.1,0,False,False,False,False,True,False,47632.1,True
+2026-12-09 17:00:00,48178.3,0,False,False,False,False,False,False,48178.3,True
+2026-12-09 18:00:00,48575.4,0,False,False,False,False,True,False,48575.4,True
+2026-12-09 19:00:00,48578.8,0,False,False,False,False,True,False,48578.8,True
+2026-12-09 20:00:00,49616.4,-1,False,True,True,False,True,False,49864.481999999996,True
+2026-12-09 21:00:00,49607.1,-1,False,True,False,False,True,False,49855.1355,True
+2026-12-09 22:00:00,50575.9,-1,False,True,True,False,True,False,50828.7795,True
+2026-12-09 23:00:00,50578.2,-1,False,True,False,False,True,False,50831.09099999999,True
+2026-12-10 00:00:00,50690.1,0,False,False,False,False,True,False,50690.1,True
+2026-12-10 01:00:00,50795.9,0,False,False,False,False,True,False,50795.9,True
+2026-12-10 02:00:00,50918.4,0,False,False,False,False,True,False,50918.4,True
+2026-12-10 03:00:00,49927.0,0,False,False,False,True,True,False,49927.0,True
+2026-12-10 04:00:00,49604.5,0,False,False,False,False,True,False,49604.5,True
