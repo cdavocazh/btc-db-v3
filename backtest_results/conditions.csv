@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-10 06:00:00,50369.2,0,False,False,False,False,True,False,50369.2,True
-2026-12-10 07:00:00,50435.5,0,False,False,False,False,True,False,50435.5,True
-2026-12-10 08:00:00,49736.2,0,False,False,False,False,True,False,49736.2,True
-2026-12-10 09:00:00,48871.0,0,False,False,False,True,False,False,48871.0,True
-2026-12-10 10:00:00,48935.0,0,False,False,False,False,False,False,48935.0,True
-2026-12-10 11:00:00,48901.5,0,False,False,False,False,False,False,48901.5,True
-2026-12-10 12:00:00,48816.9,0,False,False,False,False,False,True,48816.9,True
-2026-12-10 13:00:00,48663.5,-1,False,False,False,True,False,True,48906.8175,True
-2026-12-10 14:00:00,48842.1,0,False,False,False,False,False,True,48842.1,True
-2026-12-10 15:00:00,48476.7,-1,False,False,False,True,False,True,48719.08349999999,True
-2026-12-10 16:00:00,47625.4,-1,True,False,False,True,False,True,47863.526999999995,True
-2026-12-10 17:00:00,47810.9,0,False,False,False,False,False,True,47810.9,True
+2026-12-11 00:00:00,47587.9,0,False,False,False,False,False,True,47587.9,True
+2026-12-11 01:00:00,47508.2,0,False,False,False,False,False,True,47508.2,True
+2026-12-11 02:00:00,47429.7,0,False,False,False,False,False,True,47429.7,True
+2026-12-11 03:00:00,47493.9,0,False,False,False,False,False,True,47493.9,True
+2026-12-11 04:00:00,47338.7,0,False,False,False,False,False,True,47338.7,True
+2026-12-11 05:00:00,47363.3,0,False,False,False,False,False,True,47363.3,True
+2026-12-11 06:00:00,46969.8,-1,False,False,False,True,False,True,47204.649,True
+2026-12-11 07:00:00,46920.3,-1,False,False,False,True,False,True,47154.9015,True
+2026-12-11 08:00:00,47354.4,0,False,False,False,False,False,False,47354.4,True
+2026-12-11 09:00:00,47256.0,0,False,False,False,False,False,True,47256.0,True
+2026-12-11 10:00:00,46757.1,0,False,False,False,False,False,True,46757.1,True
+2026-12-11 11:00:00,46533.2,-1,True,False,False,True,False,True,46765.865999999995,True
