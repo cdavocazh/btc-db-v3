@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-11 00:00:00,47587.9,0,False,False,False,False,False,True,47587.9,True
-2026-12-11 01:00:00,47508.2,0,False,False,False,False,False,True,47508.2,True
-2026-12-11 02:00:00,47429.7,0,False,False,False,False,False,True,47429.7,True
-2026-12-11 03:00:00,47493.9,0,False,False,False,False,False,True,47493.9,True
-2026-12-11 04:00:00,47338.7,0,False,False,False,False,False,True,47338.7,True
-2026-12-11 05:00:00,47363.3,0,False,False,False,False,False,True,47363.3,True
-2026-12-11 06:00:00,46969.8,-1,False,False,False,True,False,True,47204.649,True
-2026-12-11 07:00:00,46920.3,-1,False,False,False,True,False,True,47154.9015,True
-2026-12-11 08:00:00,47354.4,0,False,False,False,False,False,False,47354.4,True
-2026-12-11 09:00:00,47256.0,0,False,False,False,False,False,True,47256.0,True
-2026-12-11 10:00:00,46757.1,0,False,False,False,False,False,True,46757.1,True
-2026-12-11 11:00:00,46533.2,-1,True,False,False,True,False,True,46765.865999999995,True
+2026-12-11 17:00:00,46864.7,0,False,False,False,False,False,False,46864.7,True
+2026-12-11 18:00:00,46842.8,0,False,False,False,False,False,False,46842.8,True
+2026-12-11 19:00:00,46946.1,0,False,False,False,False,False,False,46946.1,True
+2026-12-11 20:00:00,46762.1,0,False,False,False,False,False,False,46762.1,True
+2026-12-11 21:00:00,46590.8,0,False,False,False,True,False,False,46590.8,True
+2026-12-11 22:00:00,45727.3,-1,True,False,False,True,False,True,45955.936499999996,True
+2026-12-11 23:00:00,46717.8,0,False,False,False,False,False,False,46717.8,True
+2026-12-12 00:00:00,46746.5,0,False,False,False,False,False,False,46746.5,True
+2026-12-12 01:00:00,46982.9,0,False,False,False,False,False,False,46982.9,True
+2026-12-12 02:00:00,46810.0,0,False,False,False,False,False,False,46810.0,True
+2026-12-12 03:00:00,46651.4,0,False,False,False,False,False,False,46651.4,True
+2026-12-12 04:00:00,46592.9,0,False,False,False,False,False,False,46592.9,True
