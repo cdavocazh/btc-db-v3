@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-13 14:00:00,48364.3,0,False,False,False,False,False,False,48364.3,True
-2026-12-13 15:00:00,48652.0,0,False,False,False,False,True,False,48652.0,True
-2026-12-13 16:00:00,48245.4,0,False,False,False,False,True,False,48245.4,True
-2026-12-13 17:00:00,48215.2,0,False,False,False,False,False,False,48215.2,True
-2026-12-13 18:00:00,47690.3,0,False,False,False,True,False,False,47690.3,True
-2026-12-13 19:00:00,47688.9,0,False,False,False,False,False,False,47688.9,True
-2026-12-13 20:00:00,47766.4,0,False,False,False,False,False,False,47766.4,True
-2026-12-13 21:00:00,47890.2,0,False,False,False,False,False,False,47890.2,True
-2026-12-13 22:00:00,47972.4,0,False,False,False,False,False,False,47972.4,True
-2026-12-13 23:00:00,47860.7,0,False,False,False,False,False,False,47860.7,True
-2026-12-14 00:00:00,47666.4,0,False,False,False,True,False,False,47666.4,True
-2026-12-14 01:00:00,47863.6,0,False,False,False,False,False,False,47863.6,True
+2026-12-14 04:00:00,47950.0,0,False,False,False,False,False,False,47950.0,True
+2026-12-14 05:00:00,47901.6,0,False,False,False,False,False,True,47901.6,True
+2026-12-14 06:00:00,47841.4,0,False,False,False,False,False,True,47841.4,True
+2026-12-14 07:00:00,47599.7,-1,False,False,False,True,False,True,47837.69849999999,True
+2026-12-14 08:00:00,47723.5,0,False,False,False,False,False,False,47723.5,True
+2026-12-14 09:00:00,47165.4,-1,False,False,False,True,False,True,47401.227,True
+2026-12-14 10:00:00,47686.4,0,False,False,False,False,False,False,47686.4,True
+2026-12-14 11:00:00,47363.9,0,False,False,False,False,False,False,47363.9,True
+2026-12-14 12:00:00,47301.1,0,False,False,False,False,False,True,47301.1,True
+2026-12-14 13:00:00,47462.9,0,False,False,False,False,False,False,47462.9,True
+2026-12-14 14:00:00,47463.9,0,False,False,False,False,False,False,47463.9,True
+2026-12-14 15:00:00,47363.6,0,False,False,False,False,False,True,47363.6,True
