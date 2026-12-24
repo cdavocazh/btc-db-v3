@@ -1,13 +1,13 @@
 timestamp,close,potential_side,below_lower_MR_long,above_upper_MR_short,price_above_high3,price_below_low3,rsi_gt_60_BO_long,rsi_lt_40_BO_short,potential_stop,atr_gt_median_vol
-2026-12-23 23:00:00,46674.5,0,False,False,False,False,False,True,46674.5,True
-2026-12-24 00:00:00,46759.9,0,False,False,False,False,False,True,46759.9,True
-2026-12-24 01:00:00,46945.9,0,False,False,False,False,False,False,46945.9,True
-2026-12-24 02:00:00,46912.1,0,False,False,False,False,False,False,46912.1,True
-2026-12-24 03:00:00,47089.8,0,False,False,False,False,False,False,47089.8,True
-2026-12-24 04:00:00,47199.2,0,False,False,True,False,False,False,47199.2,True
-2026-12-24 05:00:00,46970.0,0,False,False,False,False,False,True,46970.0,True
-2026-12-24 06:00:00,47065.5,0,False,False,False,False,False,False,47065.5,True
 2026-12-24 07:00:00,47060.7,0,False,False,False,False,False,False,47060.7,True
 2026-12-24 08:00:00,47022.6,0,False,False,False,False,False,False,47022.6,True
 2026-12-24 09:00:00,47112.7,0,False,False,False,False,False,False,47112.7,True
-2026-12-24 10:00:00,47161.2,0,False,False,False,False,False,False,47161.2,True
+2026-12-24 10:00:00,47172.7,0,False,False,False,False,False,False,47172.7,True
+2026-12-24 11:00:00,47165.7,0,False,False,False,False,False,False,47165.7,True
+2026-12-24 12:00:00,47197.4,0,False,False,False,False,True,False,47197.4,True
+2026-12-24 13:00:00,47743.9,-1,False,True,True,False,True,False,47982.61949999999,True
+2026-12-24 14:00:00,47624.4,0,False,False,False,False,True,False,47624.4,True
+2026-12-24 15:00:00,47820.5,-1,False,True,False,False,True,False,48059.60249999999,True
+2026-12-24 16:00:00,48086.6,-1,False,True,True,False,True,False,48327.032999999996,True
+2026-12-24 17:00:00,48244.8,-1,False,True,False,False,True,False,48486.024,True
+2026-12-24 18:00:00,48269.0,0,False,False,False,False,True,False,48269.0,True
