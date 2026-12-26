@@ -2,33 +2,25 @@
   "metrics": {
     "Variant": "0.50% stop, ATR\u00d73.0",
     "Capital_Risked": "5.0%",
-    "Trades": 1393,
+    "Trades": 1394,
     "Win_rate_pct": 27.0,
     "Win_Loss_ratio": 3.0,
-    "Cum_return_pct": 1320.0,
+    "Cum_return_pct": 1323.0,
     "Max_DD_pct": 11.0,
     "Max_consec_losses": 21,
     "Max_consec_wins": 5,
-    "Win_rate_30d_pct": 23.0,
+    "Win_rate_30d_pct": 26.0,
     "Trades_30d": 39,
-    "PnL_30d": 9858.0,
-    "Win_rate_7d_pct": 38.0,
-    "Trades_7d": 8,
-    "PnL_7d": 18310.0,
-    "Win_rate_3m_pct": 27.0,
-    "Trades_3m": 82,
-    "PnL_3m": 68803.0
+    "PnL_30d": 18010.0,
+    "Win_rate_7d_pct": 44.0,
+    "Trades_7d": 9,
+    "PnL_7d": 21461.0,
+    "Win_rate_3m_pct": 28.0,
+    "Trades_3m": 83,
+    "PnL_3m": 71954.0
   },
-  "live_position": {
-    "variant": "0.50% stop, ATR\u00d73.0",
-    "entry_time": "2026-12-26 02:00:00",
-    "position": "short",
-    "entry_price": 49533.0,
-    "stop_price": 49781.0,
-    "tp_price": 48268.0
-  },
+  "live_position": null,
   "equity_curve": [
-    974851.7336080449,
     983726.0561317547,
     978726.0561317547,
     973726.0561317547,
@@ -527,8 +519,9 @@
     1410896.0604628087,
     1430291.5075401168,
     1425291.5075401168,
-    1420291.5075401168
+    1420291.5075401168,
+    1423442.9482996927
   ],
-  "last_updated": "2026-12-26 09:44:10 UTC",
-  "data_latest_timestamp": "2026-12-26 17:00:00"
+  "last_updated": "2026-12-26 16:15:23 UTC",
+  "data_latest_timestamp": "2026-12-27 00:00:00"
 }
