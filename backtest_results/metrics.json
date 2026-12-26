@@ -23,9 +23,9 @@
     "variant": "0.50% stop, ATR\u00d73.0",
     "entry_time": "2026-12-26 02:00:00",
     "position": "short",
-    "entry_price": 49543.0,
-    "stop_price": 49791.0,
-    "tp_price": 48278.0
+    "entry_price": 49533.0,
+    "stop_price": 49781.0,
+    "tp_price": 48268.0
   },
   "equity_curve": [
     974851.7336080449,
@@ -529,6 +529,6 @@
     1425291.5075401168,
     1420291.5075401168
   ],
-  "last_updated": "2026-12-26 02:54:19 UTC",
-  "data_latest_timestamp": "2026-12-26 10:00:00"
+  "last_updated": "2026-12-26 09:44:10 UTC",
+  "data_latest_timestamp": "2026-12-26 17:00:00"
 }
