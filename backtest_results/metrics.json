@@ -2,26 +2,25 @@
   "metrics": {
     "Variant": "0.50% stop, ATR\u00d73.0",
     "Capital_Risked": "5.0%",
-    "Trades": 1396,
+    "Trades": 1397,
     "Win_rate_pct": 27.0,
     "Win_Loss_ratio": 3.0,
-    "Cum_return_pct": 1313.0,
+    "Cum_return_pct": 1308.0,
     "Max_DD_pct": 11.0,
     "Max_consec_losses": 21,
     "Max_consec_wins": 5,
-    "Win_rate_30d_pct": 24.0,
-    "Trades_30d": 41,
-    "PnL_30d": 8010.0,
-    "Win_rate_7d_pct": 30.0,
-    "Trades_7d": 10,
-    "PnL_7d": -9967.0,
+    "Win_rate_30d_pct": 20.0,
+    "Trades_30d": 40,
+    "PnL_30d": -15518.0,
+    "Win_rate_7d_pct": 22.0,
+    "Trades_7d": 9,
+    "PnL_7d": -12453.0,
     "Win_rate_3m_pct": 26.0,
-    "Trades_3m": 85,
-    "PnL_3m": 53021.0
+    "Trades_3m": 86,
+    "PnL_3m": 48021.0
   },
   "live_position": null,
   "equity_curve": [
-    973726.0561317547,
     968726.0561317547,
     963726.0561317547,
     958726.0561317547,
@@ -520,8 +519,9 @@
     1428442.9482996927,
     1423442.9482996927,
     1418442.9482996927,
-    1413442.9482996927
+    1413442.9482996927,
+    1408442.9482996927
   ],
-  "last_updated": "2026-12-29 23:26:54 UTC",
-  "data_latest_timestamp": "2026-12-30 07:00:00"
+  "last_updated": "2026-12-30 06:00:35 UTC",
+  "data_latest_timestamp": "2026-12-30 14:00:00"
 }
