@@ -19,7 +19,14 @@
     "Trades_3m": 88,
     "PnL_3m": 16964.0
   },
-  "live_position": null,
+  "live_position": {
+    "variant": "0.50% stop, ATR\u00d73.0",
+    "entry_time": "2027-01-02 00:00:00",
+    "position": "long",
+    "entry_price": 46829.0,
+    "stop_price": 46595.0,
+    "tp_price": 48386.0
+  },
   "equity_curve": [
     939984.0178986714,
     934984.0178986714,
@@ -522,6 +529,6 @@
     1384700.9100666093,
     1379700.9100666093
   ],
-  "last_updated": "2027-01-01 22:08:39 UTC",
-  "data_latest_timestamp": "2027-01-02 06:00:00"
+  "last_updated": "2027-01-02 03:19:13 UTC",
+  "data_latest_timestamp": "2027-01-02 11:00:00"
 }
